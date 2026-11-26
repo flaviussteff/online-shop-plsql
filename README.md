@@ -1,4 +1,4 @@
-<h1 align="center">🛒 Online Shop: Oracle SQL &amp; PL/SQL Database</h1>
+<h1 align="center">🛒 Online Shop: Oracle PL/SQL Database</h1>
 
 <p align="center">
   <b>Database Management Systems (SGBD) project</b><br>
