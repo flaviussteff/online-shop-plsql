@@ -1,0 +1,9 @@
+# Original working copy of the SQL (superseded by exercises/)
+textSQL.txt
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+.vscode/
+*.log
+~$*
