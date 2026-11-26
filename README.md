@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Database Management Systems (SGBD) project</b><br>
-  Hăbeanu Flavius-Ștefan · Series 24, Group 244 · Academic year 2025–2026
+  Hăbeanu Flavius-Ștefan · Academic year 2025–2026
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle%20Database-19c-F80000?logo=oracle&logoColor=white" alt="Oracle 19c">
-  <img src="https://img.shields.io/badge/Language-SQL%20%7C%20PL%2FSQL-336791" alt="SQL | PL/SQL">
+  <img src="https://img.shields.io/badge/Language-SQL%20%7C%20PL%2FSQL-336791" alt="PL/SQL">
   <img src="https://img.shields.io/badge/IDE-Oracle%20SQL%20Developer-6DB33F" alt="SQL Developer">
   <img src="https://img.shields.io/badge/OS-Windows%2011-0078D6?logo=windows&logoColor=white" alt="Windows 11">
 </p>
